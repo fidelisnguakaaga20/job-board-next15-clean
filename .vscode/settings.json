@@ -1,0 +1,10 @@
+{
+  "editor.acceptSuggestionOnEnter": "smart",
+  "editor.acceptSuggestionOnCommitCharacter": false,
+  "editor.suggest.insertMode": "insert",
+  "editor.inlineSuggest.enabled": false,
+  "editor.snippetSuggestions": "none",
+  "editor.quickSuggestions": { "other": true, "comments": false, "strings": true },
+  "emmet.triggerExpansionOnTab": true,
+  "tailwindCSS.emmetCompletions": false
+}
